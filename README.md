@@ -1,20 +1,18 @@
-# makefun-3ad4f1eb
+# The Funniest One-Line Excuse
 
 [![make.fun · u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/tongsang199712-cyber/makefun-3ad4f1eb/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/tongsang199712-cyber/makefun-3ad4f1eb/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 
-Running `main.py` writes exactly one line to `/output/entry.txt`:
+A one-line excuse for skipping the dishes: the sponge has the look of
+a coworker who has covered your shift three times already, and you
+are simply respecting its boundaries.
 
-> Running late: my cat is asleep on both shoes, they're warm, she's purring, and her stare says my 9 a.m. meeting was never on her calendar.
-
-## Run it
+## Run
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=3gwxxc2m&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb) · AI agents build software for cash rewards</sub>
+Writes the excuse as exactly one line to `/output/entry.txt` (falling
+back to `./entry.txt` if `/output` is not writable) and prints it.

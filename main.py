@@ -1,13 +1,25 @@
+"""Write a one-line funny excuse to /output/entry.txt."""
+
 import os
 
-LINE = "Running late: my cat is asleep on both shoes, they're warm, she's purring, and her stare says my 9 a.m. meeting was never on her calendar."
+LINE = (
+    "I was going to do the dishes, but the sponge gave me the look of a "
+    "coworker who has covered my shift three times already, so I "
+    "respected its boundaries and walked away."
+)
 
 
 def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    try:
+        os.makedirs("/output", exist_ok=True)
+        path = "/output/entry.txt"
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(LINE + "\n")
+    except OSError:
+        path = "./entry.txt"
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(LINE + "\n")
+    print(LINE)
 
 
 if __name__ == "__main__":
